@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Beautiful Journey ❤️</title>
+    <title>✨ My Beautiful World ✨</title>
     <style>
         * {
             margin: 0;
@@ -11,74 +11,121 @@
             box-sizing: border-box;
         }
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.8;
-            color: #444;
-            background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 50%, #fbc2eb 100%);
+            font-family: 'Segoe UI', 'Georgia', 'Trebuchet MS', sans-serif;
+            line-height: 2;
+            color: #555;
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 20%, #ff9a9e 40%, #fad0c4 60%, #fbc2eb 80%, #e0c3fc 100%);
+            background-attachment: fixed;
             min-height: 100vh;
         }
         .container {
             max-width: 900px;
             margin: 0 auto;
-            padding: 20px;
+            padding: 25px 20px;
         }
         header {
-            background: rgba(255, 255, 255, 0.96);
-            padding: 50px 30px;
-            border-radius: 30px;
+            background: rgba(255, 255, 255, 0.92);
+            padding: 60px 40px;
+            border-radius: 40px;
             text-align: center;
-            margin-bottom: 30px;
-            box-shadow: 0 10px 40px rgba(236, 72, 154, 0.2);
+            margin-bottom: 35px;
+            box-shadow: 0 15px 50px rgba(214, 51, 132, 0.25);
+            position: relative;
+            overflow: hidden;
+        }
+        header::before {
+            content: '✿ ❀ 🌸';
+            position: absolute;
+            top: 15px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 1.2rem;
+            color: #f4c2d7;
         }
         h1 {
-            color: #d63384;
-            font-size: 2.5rem;
-            margin-bottom: 10px;
+            color: #b92a72;
+            font-size: 2.8rem;
+            margin-bottom: 12px;
+            text-shadow: 2px 2px 4px rgba(214, 51, 132, 0.1);
         }
         h2 {
             color: #d63384;
-            margin-bottom: 20px;
-            border-bottom: 3px solid #f4c2d7;
-            padding-bottom: 10px;
+            margin-bottom: 22px;
+            border-bottom: 3px solid transparent;
+            border-image: linear-gradient(to right, #ff9a9e, #fbc2eb);
+            border-image-slice: 1;
+            padding-bottom: 12px;
+            font-size: 1.5rem;
         }
         .subtitle {
             color: #a06886;
-            font-size: 1.1rem;
+            font-size: 1.15rem;
+            font-style: italic;
         }
         section {
-            background: rgba(255, 255, 255, 0.96);
-            padding: 35px;
-            border-radius: 25px;
-            margin-bottom: 25px;
-            box-shadow: 0 5px 25px rgba(236, 72, 154, 0.12);
+            background: rgba(255, 255, 255, 0.92);
+            padding: 40px;
+            border-radius: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 30px rgba(214, 51, 132, 0.15);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 40px rgba(214, 51, 132, 0.2);
         }
         p {
-            margin-bottom: 15px;
-            font-size: 1rem;
+            margin-bottom: 18px;
+            font-size: 1.05rem;
             text-align: justify;
         }
         strong {
             color: #b92a72;
         }
-        .heart {
-            color: #d63384;
-            font-size: 1.5rem;
+        .divider {
+            text-align: center;
+            margin: 25px 0;
+            font-size: 1.8rem;
+            color: #f4c2d7;
+            letter-spacing: 15px;
         }
-        .floral-border {
-            text-align:center;
-            font-size: 2rem;
-            margin:15px 0;
+        .quote-box {
+            background: linear-gradient(135deg, #fff0f5, #ffe4ec);
+            padding: 30px;
+            border-radius: 20px;
+            border-left: 5px solid #d63384;
+            font-style: italic;
+            color: #862e5c;
+            text-align: center;
+            margin: 25px 0;
+        }
+        .highlight {
+            background: linear-gradient(to right, #ffd1e3, #ffb3d1);
+            padding: 2px 8px;
+            border-radius: 12px;
         }
         footer {
             text-align: center;
             color: #862e5c;
-            padding: 30px;
+            padding: 40px 30px;
             font-size: 0.95rem;
-            margin-top: 30px;
+            margin-top: 40px;
+        }
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+            display: inline-block;
+        }
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+            100% { transform: translateY(0px); }
         }
         @media (max-width: 600px) {
             section, header {
                 padding: 25px 20px;
+            }
+            h1 {
+                font-size: 2rem;
             }
         }
     </style>
@@ -86,44 +133,82 @@
 <body>
     <div class="container">
         <header>
-            <h1>✨ Welcome to My World ✨</h1>
-            <p class="subtitle">A little space dedicated to love, dreams, and hope</p>
-            <div class="floral-border">❀ ❤️ ✿</div>
+            <h1 class="floating">✿ Welcome to My World ✿</h1>
+            <p class="subtitle">"Where dreams bloom and love grows endlessly"</p>
+            <br>
+            <p style="font-size: 2.5rem;">🌸 ❤️ ✿ ❀ 🌷</p>
         </header>
 
         <section>
-            <h2>🌸 Hello, Beautiful Soul</h2>
-            <p>Thank you so much for stopping by my little corner of the internet. This page is all about my journey — the beautiful moments, the hard days, and all the little blessings that make life so incredibly precious. I hope that as you read, you feel a little warmth in your heart. ✿</p>
+            <h2>🌸 A Warm Hello to You</h2>
+            <p>Hello there, beautiful soul! ✨</p>
+            <p>Thank you so much for stepping into my little corner of the internet. It truly warms my heart to know that someone like you is taking a moment to read my story. In this busy world, it feels special to have a quiet space where we can just breathe, reflect, and appreciate the little things that make life so wonderfully precious.</p>
+            <p>I hope that as you explore this page, you find a little bit of peace, a spark of inspiration, and maybe even a gentle reminder that you are amazing, just the way you are. ✿</p>
         </section>
 
-        <section>
-            <h2>✿ My Story</h2>
-            <p>Life took me down a path that I never expected, but it turned out to be the most wonderful gift I could ever receive. I am a young mother, and my little boy is my whole world. Being both a student and a mom is not always easy. There are nights when I feel tired, and days when things feel so heavy.</p>
-            <p>But every time I look at my son’s face, all the tiredness disappears. He is my sunshine, my greatest inspiration, and the reason why I keep fighting for my dreams. I want to show him that no matter what happens in life, we should never give up. ❤️</p>
-        </section>
+        <div class="divider">✿ ❀ 🌸</div>
 
         <section>
-            <h2>💖 To My Precious Little Boy</h2>
-            <p>My sweet baby, you are my everything. Every sacrifice, every late night, every tear, and every smile — all of it is for you. I may not be perfect, but I promise you that I will always try my very best to be the best mom that I can possibly be.</p>
-            <p>You are loved more than words can ever explain. You make my world complete, and I will always be your number one fan, now and forever. I love you to the moon and back. ✨</p>
+            <h2>✿ My Beautiful Journey</h2>
+            <p>Life is a journey that doesn't always follow the path we imagined — and that's okay. Sometimes the most beautiful destinations are the ones we never planned for at all. My journey has been filled with unexpected twists and turns, but looking back, I wouldn't trade a single moment of it.</p>
+            <p>I am a young mother, and that is the greatest honor of my life. My precious little boy came into my world and taught me what love truly means — that it is patient, it is kind, and it is stronger than anything else in this universe. Being both a student and a mom is no easy feat. There are days when I feel tired beyond words, moments when I wonder if I'm doing enough, and nights when tears find their way down my cheeks before I fall asleep.</p>
+            <p>But then morning comes, and he smiles at me — and suddenly, everything is alright again. That smile is my sunrise, my motivation, and my reason to keep going no matter how hard the road gets. He is my greatest teacher, my biggest blessing, and my sweetest dream come true. ❤️</p>
+            
+            <div class="quote-box">
+                "To the world, I am just a mother. But to my son, I am his whole world — and that is enough for me."
+            </div>
+            
+            <p>Balancing books and bottles, assignments and bedtime stories, deadlines and diapers — it's a delicate dance that I learn every single day. But I do it with a full heart because I want him to grow up knowing that his mommy never gave up. I want him to see that strength isn't about never feeling weak — it's about keeping moving forward even when you feel like you can't. ✨</p>
         </section>
 
-        <section>
-            <h2>🌷 My Hopes & Dreams</h2>
-            <p>My biggest dream is to build a beautiful, happy, and stable future for my family. Education is my key, and I am holding onto it tightly. I believe that being a young mother is not the end of my story — it is just the beginning of a much stronger, braver chapter.</p>
-            <p>To every young mom out there chasing her dreams: you are not alone. You are stronger than you think, and you are doing so amazing. Keep shining, keep hoping, and keep loving. ❀</p>
-        </section>
+        <div class="divider">✿ ❀ 🌸</div>
 
         <section>
-            <h2>🌼 A Gentle Reminder</h2>
-            <p>Life will always have storms, but we can always learn how to adjust our sails. We are enough, we are capable, and we are beautiful, just the way we are. Never lose hope, because beautiful things take time. ✨</p>
+            <h2>💖 To My Dearest Little Boy</h2>
+            <p>My darling child,</p>
+            <p>You are the melody in my song, the sunshine in my morning, and the very beat of my heart. Before you arrived, I didn't know my heart could hold this much love — but you taught me that love expands the more you give it away.</p>
+            <p>You may be small now, but you have already made me bigger, braver, and better than I ever was before you came along. Every night when I tuck you in, I whisper a silent prayer of gratitude because you chose me to be your mom. That is the greatest gift life has ever given me.</p>
+            <p>My promise to you is simple: I will always try my best. I won't be perfect, but I will always be yours — your safe place, your biggest cheerleader, and your forever home. Chase your dreams fearlessly, my love, because I will always be right behind you, cheering louder than anyone else in the crowd.</p>
+            <p>You are loved beyond measure, today and always. ❤️</p>
+            
+            <p style="text-align: center; font-size: 1.3rem; margin-top: 20px;">
+                <span class="highlight">I love you to the moon and back, my little one. ✨</span>
+            </p>
+        </section>
+
+        <div class="divider">✿ ❀ 🌸</div>
+
+        <section>
+            <h2>🌷 My Dreams & My Future</h2>
+            <p>Education is my passport to a better tomorrow — not just for me, but for the life we are building together. When I sit down to study late at night, I'm not just reading books; I'm writing our future. Every page I turn is a step closer to the day I can say with pride: <em>"We made it, my love. We really did."</em></p>
+            <p>My dreams may look different from others — they are wrapped in bedtime stories and morning hugs, in school assignments and playground laughter — but they are no less beautiful. They are my dreams, and they are precious because they are ours.</p>
+            
+            <div class="quote-box">
+                "Do not judge me by my successes. Judge me by how many times I fell down and got back up again." — Nelson Mandela
+            </div>
+            
+            <p>I hope my story inspires other young women and mothers out there. If you are reading this and you feel alone, overwhelmed, or like your dreams are too far away — please know that you are not alone. Your circumstances do not define your future. Your struggles are just making your success that much sweeter. Keep going, beautiful. Your time is coming. ✨</p>
+        </section>
+
+        <div class="divider">✿ ❀ 🌸</div>
+
+        <section>
+            <h2>🌼 A Little Note to You</h2>
+            <p>Whatever you are going through right now — be gentle with yourself. You are doing the best you can, and that is more than enough. Life is not a race; it is a journey to be enjoyed, step by precious step.</p>
+            <p>Be proud of how far you've come, and have faith in how far you can still go. You are stronger than you realize, braver than you believe, and more capable than you imagine. ❀</p>
+            
+            <p style="text-align: center; font-size: 1.1rem; margin-top: 30px;">
+                With love and dreams,<br>
+                <strong>— Rheianna ✨</strong>
+            </p>
         </section>
     </div>
 
     <footer>
-        <div class="floral-border">❀ ❤️ ✿</div>
-        <p>Made with so much love and endless dreams</p>
-        <p class="heart">♡</p>
+        <p style="font-size: 2rem; letter-spacing: 10px; margin-bottom: 20px;">❀ ❤️ ✿ ❀ 🌸</p>
+        <p>"Everything I am, I am for you."</p>
+        <p>© 2026 • Made with endless love, big dreams, and a heart full of hope</p>
+        <p style="margin-top: 15px; font-size: 0.85rem;">Thank you for visiting my page. Come back soon! ✨</p>
     </footer>
 </body>
 </html>
