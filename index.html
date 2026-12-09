@@ -5,31 +5,35 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>LITERA — Rheianna Olan</title>
     <style>
-        * {margin: 0; padding: 0; box-sizing: border-box;}
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
+            line-height: 1.8;
             color: #333;
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             min-height: 100vh;
         }
-        .container {max-width: 900px; margin: 0 auto; padding: 20px;}
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
         header {
-            background: rgba(255,255,255,0.95);
-            padding: 40px;
-            border-radius: 15px;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 50px 30px;
+            border-radius: 20px;
             text-align: center;
             margin-bottom: 30px;
-            box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
         }
-        h1 {color: #2c3e50; font-size: 2.2rem; margin-bottom: 10px;}
-        .subtitle {color: #7f8c8d; font-size: 1.1rem;}
-        section {
-            background: white;
-            padding: 35px;
-            border-radius: 15px;
-            margin-bottom: 25px;
-            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        h1 {
+            color: #2c3e50;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
         }
         h2 {
             color: #667eea;
@@ -37,35 +41,117 @@
             border-bottom: 2px solid #667eea;
             padding-bottom: 10px;
         }
-        p {margin-bottom: 15px; font-size: 1rem;}
-        strong {color: #2c3e50;}
-        footer {text-align: center; color: white; padding: 25px; font-size: 0.9rem; margin-top: 30px;}
+        .subtitle {
+            color: #7f8c8d;
+            font-size: 1.1rem;
+        }
+        section {
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        }
+        p {
+            margin-bottom: 15px;
+            font-size: 1rem;
+            text-align: justify;
+        }
+        strong {
+            color: #2c3e50;
+        }
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px 30px;
+            margin-top: 10px;
+        }
+        .info-item p {
+            margin-bottom: 8px;
+        }
+        footer {
+            text-align: center;
+            color: white;
+            padding: 30px;
+            font-size: 0.95rem;
+            margin-top: 30px;
+        }
+        @media (max-width: 600px) {
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+            section, header {
+                padding: 25px 20px;
+            }
+        }
     </style>
 </head>
 <body>
     <div class="container">
         <header>
             <h1>RHEIANNA CUESTAS OLAN</h1>
-            <p class="subtitle">BSBA-FINMGT-BA • 2620321</p>
+            <p class="subtitle">BSBA — Financial Management • FM1A • 2620321</p>
         </header>
+
+        <section>
+            <h2>Welcome to My Page</h2>
+            <p>Hello and welcome! Thank you for visiting my personal website. This space is dedicated to my journey as a college student, my learnings, and the different activities I will be creating throughout this semester. I hope you enjoy exploring my page!</p>
+        </section>
+
         <section>
             <h2>About Me</h2>
-            <p>Hello! I'm Rheianna, a first-year college student taking Bachelor of Science in Business Administration major in Financial Management at the University of Batangas. I'm a dedicated learner who strives to grow academically while discovering my potential in the business world.</p>
+            <p>Hi there! I am Rheianna Cuestas Olan, a first-year college student taking up Bachelor of Science in Business Administration major in Financial Management at the University of Batangas. I am a proud mother to a wonderful little boy who serves as my greatest inspiration and motivation to pursue my dreams. Balancing motherhood and studies is not always easy, but knowing that I am building a bright future for him gives me the strength to keep going every single day.</p>
+            <p>Being a student and a young mother has taught me so many valuable lessons — patience, time management, resilience, and the true meaning of sacrifice. My son is my biggest blessing and my driving force. Everything I do, I do it for him and for the life we are building together. I believe that being a young mother is not a barrier to success — instead, it is a powerful motivation to work harder and never give up on my goals.</p>
+            <p>Aside from being a mom and a student, I am someone who values hard work, honesty, and kindness. I believe that education is one of the greatest gifts I can give myself and my child, and I am committed to finishing my studies no matter what challenges come my way. My goal is to graduate, build a stable career, and provide a good life for my family — especially for my son, who deserves nothing but the best in this world.</p>
         </section>
+
         <section>
-            <h2>My Information</h2>
-            <p><strong>Full Name:</strong> Rheianna Cuestas Olan</p>
-            <p><strong>Student ID:</strong> 2620321</p>
-            <p><strong>Program:</strong> BSBA - Financial Management</p>
-            <p><strong>Section:</strong> FM1A</p>
+            <h2>My Personal Information</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <p><strong>Full Name:</strong> Rheianna Cuestas Olan</p>
+                    <p><strong>Student ID:</strong> 2620321</p>
+                    <p><strong>Course:</strong> Bachelor of Science in Business Administration</p>
+                    <p><strong>Major:</strong> Financial Management</p>
+                </div>
+                <div class="info-item">
+                    <p><strong>Section:</strong> FM1A</p>
+                    <p><strong>School:</strong> University of Batangas</p>
+                    <p><strong>Location:</strong> Lipa City, Batangas</p>
+                    <p><strong>Role:</strong> Student • Proud Mom ❤️</p>
+                </div>
+            </div>
         </section>
+
+        <section>
+            <h2>My Inspiration — My Son</h2>
+            <p>To my precious little boy: You are the reason why I strive to be better every day. Every sacrifice, every late night studying, and every effort I make is for you. You may not understand it now, but one day I hope you see that your dreams are worth chasing, and that you can achieve anything you set your heart to. Never give up, always be kind, and remember that Mommy will always be your biggest cheerleader. I love you more than words can say — you are my greatest achievement and my greatest joy. ❤️</p>
+        </section>
+
+        <section>
+            <h2>About This Website</h2>
+            <p>This website was created as part of my requirements for the subject <strong>LITERA — Living in the IT Era</strong>. Here, I will be sharing my activities, reflections, and outputs throughout the course. Creating this page has been a learning experience for me, and I hope to improve and add more content as we go along this journey together.</p>
+            <p>Through this subject, I hope to learn more about technology, its role in our daily lives, and how I can use it to improve myself, my studies, and eventually contribute to my community and my future career. Thank you for being part of this small step toward my bigger dreams.</p>
+        </section>
+
         <section>
             <h2>My LITERA Works</h2>
-            <p>Here you will find my outputs, reflections, and activities for the Living in the IT Era (LITERA) subject.</p>
+            <p>Below are the activities and outputs I have completed for this subject. Feel free to browse through them as I continue to learn and grow throughout this semester:</p>
+            <p>📌 <strong>Activity 1:</strong> Creating My Personal Website — This page you are viewing right now!</p>
+            <p>📌 <strong>Activity 2:</strong> Coming soon...</p>
+            <p>📌 <strong>Reflections:</strong> Coming soon...</p>
+        </section>
+
+        <section>
+            <h2>My Message</h2>
+            <p>To my fellow students: Whatever your situation is, never let your circumstances define your future. Whether you are balancing family life, work, or personal challenges — you are capable of achieving your dreams. Keep pushing forward, believe in yourself, and remember that your struggles today are building your strength for tomorrow. You are stronger than you think, and you are not alone. We are all in this together. ❤️</p>
         </section>
     </div>
+
     <footer>
-        <p>© 2026 Rheianna Cuestas Olan | University of Batangas</p>
+        <p>"Education is the most powerful weapon which you can use to change the world." — Nelson Mandela</p>
+        <p>© 2026 Rheianna Cuestas Olan | University of Batangas | All Rights Reserved</p>
+        <p>Created with ❤️ for my son and my dreams</p>
     </footer>
 </body>
 </html>
